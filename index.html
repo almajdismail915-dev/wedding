@@ -1,0 +1,58 @@
+<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>دعوة زفاف دعاء & محمد</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}body{background:#e9e0d2;color:#6b4a2b;font:18px/1.9 Amiri,serif;text-align:center}
+main{max-width:480px;margin:auto;background:#f4eee3;container-type:inline-size}
+.card{aspect-ratio:736/1308;background:url(assets/card.jpg) center/100% 100%;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4cqw;padding:20cqw 15cqw}
+.q,.p,.d,.names,h2{font-family:'Amiri Quran',Amiri,serif;font-weight:400}.q{line-height:2.3}.b{font-size:25px}.m{font-size:6.4cqw;border-block:3px double #b8995f;padding:2cqw 0}
+.p{white-space:pre-line;font-size:4.4cqw}h2{font-size:30px;line-height:2;color:#8a672f}
+.names{font-size:14cqw;line-height:1.7;color:#8a672f}.names span{display:block}.d{font-size:4.6cqw}.d i{display:block;font-style:normal;color:#b8995f;line-height:1}
+.f{background:url(assets/card.jpg) center/cover;padding:26cqw 14cqw;display:flex;flex-direction:column;justify-content:center;align-items:center}.f>*{max-width:100%}.mono{display:block;height:70cqw}.nm{display:block;height:21cqw;margin:0 auto}.amp{font-size:9cqw;color:#b8995f;line-height:1.3}
+#cd{display:flex;direction:rtl;justify-content:center;gap:8px}#cd div{border:3px double #b8995f;border-radius:40px 40px 8px 8px;width:68px;padding:8px 0;background:#fffaf1}#cd b{display:block;font-size:26px}
+.btn{display:inline-block;font:inherit;color:#4d3418;background:linear-gradient(110deg,#d9c08e,#fbf0d4,#cdb077);border:1px solid #a9884e;border-radius:30px;padding:6px 26px;text-decoration:none;cursor:pointer}.btn[aria-disabled=true],.btn:disabled{opacity:.5}
+input,textarea{width:100%;font:inherit;color:inherit;background:#fffaf1;border:1px solid #c7ad78;border-radius:10px;padding:8px 12px;margin-bottom:10px}
+.msg{border:3px double #b8995f;background:#fffaf1;border-radius:14px;padding:10px;margin-top:12px;overflow-wrap:anywhere;white-space:pre-line}
+#env{position:fixed;inset:0;max-width:480px;margin:auto;container-type:size;overflow:hidden;z-index:5;perspective:1400px}
+#stage{position:absolute;top:50%;left:50%;translate:-50% -50%;width:max(100cqw,56.25cqh);aspect-ratio:9/16;transform-style:preserve-3d;direction:ltr}
+.door{position:absolute;inset:0;background:url(assets/envelope.jpg) center/cover;transition:transform 1.8s .2s ease-in-out,opacity .8s 1.3s}
+.l{clip-path:inset(0 49.8% 0 0);transform-origin:left}.r{clip-path:inset(0 0 0 50.2%);transform-origin:right}
+#seal{position:absolute;inset:0;width:100%;border:0;background:none;cursor:pointer;z-index:3}
+.hint{position:absolute;inset-inline:18%;background:#fffaf1d9;border-radius:30px;z-index:2;direction:rtl}
+.open .l{transform:rotateY(-105deg);opacity:0}.open .r{transform:rotateY(105deg);opacity:0}
+.open .hint{opacity:0}
+#env{background:url(assets/card.jpg) center/cover;transition:opacity .9s}#env.gone{opacity:0;visibility:hidden;transition:opacity .9s,visibility 0s .9s}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<div id="env"><div id="stage"><div class="door l"></div><div class="door r"></div>
+<p class="hint q" style="top:9%" data-t="1"></p><button id="seal" aria-label="فتح الدعوة"></button><p class="hint" style="top:66%" data-t="2"></p></div></div>
+<main>
+<section class="card"><p class="q b" data-t="3"></p><p class="q m" data-t="4"></p><p class="p" data-t="19"></p></section>
+<section class="card"><img class="mono" src="assets/monogram.png" alt="د & م" width="150" height="400"></section>
+<section class="card"><div class="names"><img class="nm" src="assets/doaa.png" data-alt="5" width="240" height="95"><div class="amp">&</div><img class="nm" src="assets/muhammad.png" data-alt="6" width="240" height="95"></div>
+<p class="d"><i>◈</i><span data-t="7"></span> <span data-t="8"></span></p><p class="d"><i>◷</i><span data-t="11"></span></p><p class="d"><i>⌖</i><span data-t="9"></span> – <span data-t="10"></span></p></section>
+<section class="f"><div id="cd"></div><h2 id="cdm"></h2>
+<h2 data-t="12"></h2><p><span data-t="9"></span> – <span data-t="10"></span></p><a class="btn" id="map" target="_blank" rel="noopener" data-t="13"></a></section>
+<section class="f"><h2 data-t="14"></h2><p data-t="15"></p>
+<form id="form"><input name="name" placeholder="الاسم" aria-label="الاسم" maxlength="50" required><textarea name="message" placeholder="رسالة التهنئة" aria-label="رسالة التهنئة" maxlength="400" rows="3" required></textarea><input name="website" tabindex="-1" autocomplete="off" hidden><button class="btn" data-t="16"></button></form>
+<p id="st" role="status"></p><div id="list"></div><h2 data-t="18"></h2></section>
+</main>
+<script src="content.js"></script><script>
+const T=TEXT,C=CONFIG,$=s=>document.querySelector(s);
+document.querySelectorAll('[data-alt]').forEach(e=>e.alt=T[e.dataset.alt]);document.querySelectorAll('[data-t]').forEach(e=>e.textContent=T[e.dataset.t]);
+document.body.style.overflow='hidden';
+$('#seal').onclick=()=>{$('#env').classList.add('open');setTimeout(()=>{$('#env').classList.add('gone');document.body.style.overflow=''},matchMedia('(prefers-reduced-motion:reduce)').matches?0:2300)};
+if(C.mapsUrl)$('#map').href=C.mapsUrl;else $('#map').setAttribute('aria-disabled','true');
+function tick(){const n=Date.now(),l=Date.parse(C.start)-n;
+if(l<=0){$('#cd').innerHTML='';$('#cdm').textContent=n<Date.parse(C.end)?T[21]:T[18];return}
+const s=Math.floor(l/1000);$('#cd').innerHTML=[[s/86400,'يوم'],[s/3600%24,'ساعة'],[s/60%60,'دقيقة'],[s%60,'ثانية']].map(([v,k])=>`<div><b>${Math.floor(v)}</b>${k}</div>`).join('')}
+tick();setInterval(tick,1000);
+const form=$('#form'),st=$('#st'),btn=form.querySelector('button');
+async function load(){const j=await(await fetch(C.apiUrl)).json();if(!j.ok)throw 0;
+$('#list').replaceChildren(...j.messages.map(m=>{const d=document.createElement('div'),b=document.createElement('b'),p=document.createElement('p');d.className='msg';b.textContent=m.name;p.textContent=m.message;d.append(b,p);return d}))}
+const off=()=>{st.textContent=T[22];btn.disabled=true};
+C.apiUrl?load().catch(off):off();
+form.onsubmit=async e=>{e.preventDefault();const d=Object.fromEntries(new FormData(form));if(!d.name.trim()||!d.message.trim())return st.textContent='اكتب الاسم والرسالة';
+btn.disabled=true;st.textContent='جارٍ الإرسال…';
+try{const j=await(await fetch(C.apiUrl,{method:'POST',body:JSON.stringify(d)})).json();if(!j.ok)throw j.error;form.reset();st.textContent=T[17];load().catch(()=>{})}
+catch(x){st.textContent=typeof x=='string'?x:'تعذّر تأكيد الإرسال، حاول لاحقاً'}btn.disabled=false};
+</script></html>
